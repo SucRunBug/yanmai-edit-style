@@ -1,0 +1,20 @@
+{
+  "metric": "各展区访客净增减",
+  "period": "周日与周六相比",
+  "unit": "人",
+  "positive": "增加",
+  "negative": "减少",
+  "canvas": [960, 540],
+  "fps": 25,
+  "seconds": 6,
+  "first": 1.1,
+  "rows": [
+    {"name": "纪实", "value": 60},
+    {"name": "人像", "value": -20},
+    {"name": "街景", "value": 10},
+    {"name": "风光", "value": 0},
+    {"name": "静物", "value": -10}
+  ],
+  "mean": {"cue": 3.3, "complete": true},
+  "focus": {"name": "人像", "cue": 5.3}
+}

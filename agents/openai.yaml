@@ -1,0 +1,6 @@
+interface:
+  display_name: "燕麦剪辑手法库"
+  short_description: "拆解参考片的剪法，按口播和手头素材选择八类动效并输出静音配画"
+  default_prompt: "用 $yanmai-edit-style 根据这段口播和素材选剪法，说明哪些地方保留原画面，先给分镜建议。"
+policy:
+  allow_implicit_invocation: true
